@@ -90,6 +90,6 @@ def run_bot():
             time.sleep(3)
 
 
-if name == "__main__":
+if __name__ == "__main__":
     threading.Thread(target=start_health_server, daemon=True).start()
     run_bot()
